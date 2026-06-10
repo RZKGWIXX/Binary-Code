@@ -2,6 +2,10 @@
 
 Static web page about binary code with animated 0/1 visuals.
 
+## Showcase
+
+![Binary Code showcase](showcase.png)
+
 ## Stack
 
 - HTML
